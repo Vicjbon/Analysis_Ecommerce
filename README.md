@@ -1,10 +1,6 @@
 # Analysis_Ecommerce
 Projeto de análise de dados e machine learning em um e-commerce brasileiro usando Python, SQL e MySQL.
 
-# Analysis_Ecommerce
-
-Projeto de análise de dados em um e-commerce brasileiro, usando SQL, MySQL e Python.
-
 ## Sobre o projeto
 Análise do Brazilian E-Commerce Public Dataset by Olist, com foco em responder perguntas de negócio sobre pedidos, clientes, frete e pagamentos.
 
